@@ -1,31 +1,39 @@
-# BlazeDemo Automation Framework
+BlazeDemo Automation Framework
 
-## 1. Project Overview
+1. Project Overview
 
 BlazeDemo Automation Framework is a Java-based web automation testing framework developed using Selenium WebDriver, TestNG and Maven.
 
-The framework automates the flight booking functionality of the BlazeDemo demo application.
+The framework automates the flight booking functionality of the BlazeDemo demo application, covering flight search, flight selection, passenger details and end-to-end booking confirmation.
 
-**Application URL:** https://blazedemo.com
+Application URL: https://blazedemo.com
 
-## 2. Technologies Used
+GitHub Repository: https://github.com/Anjali30012002/BlazeDemoAutomation
 
-- Java 11
-- Selenium WebDriver 4.27.0
-- TestNG 7.10.2
-- Maven
-- ExtentReports 5.1.2
-- Chrome Browser
-- IntelliJ IDEA
-- Git and GitHub
+2. Technologies Used
 
-## 3. Framework Design
+Java 11
+
+Selenium WebDriver 4.27.0
+
+TestNG 7.10.2
+
+Maven
+
+ExtentReports 5.1.2
+
+Chrome Browser
+
+IntelliJ IDEA
+
+Git and GitHub
+
+3. Framework Design
 
 The project follows the Page Object Model (POM) design pattern to maintain reusable, readable and maintainable automation code.
 
-### Project Structure
+Project Structure
 
-```text
 BlazeDemoAutomation/
 │
 ├── src/
@@ -59,138 +67,206 @@ BlazeDemoAutomation/
 │           └── config.properties
 │
 ├── screenshots/
+│   └── Successful_Test_Execution.png
+│
 ├── reports/
 │   └── ExtentReport.html
 │
 ├── testng.xml
 ├── pom.xml
 └── README.md
-```
 
-## 4. Automated Test Scenarios
+4. Automated Test Scenarios
 
 The framework currently executes the following test scenarios:
 
-1. Verify Home Page Title
-2. Verify Flight Search Functionality
-3. Verify Flight Details and Prices
-4. Verify Complete Flight Booking
+Verify Home Page Title.
 
-### Flight Booking Workflow
+Verify Flight Search Functionality.
 
-- Open BlazeDemo application.
-- Select departure city.
-- Select destination city.
-- Search available flights.
-- Validate flight details.
-- Select the cheapest available flight.
-- Enter passenger details.
-- Enter payment information.
-- Complete flight booking.
-- Validate booking confirmation and booking ID.
+Verify Flight Details and Prices.
 
-## 5. Framework Features
+Verify Complete Flight Booking.
 
-- Page Object Model (POM).
-- Reusable page classes and methods.
-- TestNG test execution.
-- Maven dependency management.
-- Configurable browser and application URL.
-- Explicit waits for synchronization.
-- Automatic browser setup and teardown.
-- TestNG listener implementation.
-- Automatic screenshots on test failures.
-- ExtentReports HTML execution report.
-- Flight price extraction and cheapest flight selection.
-- Assertions for functional validation.
+Flight Booking Workflow
 
-## 6. Configuration
+Open BlazeDemo application.
+
+Select departure city.
+
+Select destination city.
+
+Search available flights.
+
+Validate flight details.
+
+Extract available flight prices.
+
+Select the cheapest available flight.
+
+Enter passenger details.
+
+Enter payment information.
+
+Complete flight booking.
+
+Validate booking confirmation and booking ID.
+
+5. Framework Features
+
+Page Object Model (POM).
+
+Reusable page classes and methods.
+
+TestNG test execution.
+
+Maven dependency management.
+
+Configurable browser and application URL.
+
+Explicit waits for synchronization.
+
+Automatic browser setup and teardown.
+
+TestNG listener implementation.
+
+Automatic screenshots on test failures.
+
+ExtentReports HTML execution report.
+
+Flight price extraction and cheapest flight selection.
+
+Assertions for functional validation.
+
+Centralized configuration management.
+
+Git and GitHub version control.
+
+6. Configuration
 
 Configuration is maintained in:
 
-`src/test/resources/config.properties`
+src/test/resources/config.properties
 
-```properties
 baseUrl=https://blazedemo.com
 browser=chrome
 explicitWait=15
 headless=false
-```
 
-## 7. How to Execute the Project
+The configuration file allows the application URL, browser, explicit wait duration and headless execution setting to be maintained centrally.
 
-### Prerequisites
+7. How to Execute the Project
 
-- Java JDK 11 or compatible version.
-- Maven installed and configured.
-- Google Chrome installed.
-- Matching ChromeDriver configured in the project environment.
-- Git installed.
+Prerequisites
 
-### Step 1: Clone the Repository
+Java JDK 11 or compatible version.
 
-```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-```
+Maven installed and configured.
 
-### Step 2: Navigate to Project Directory
+Google Chrome installed.
 
-```bash
+Matching ChromeDriver configured in the project environment.
+
+Git installed.
+
+Step 1: Clone the Repository
+
+git clone https://github.com/Anjali30012002/BlazeDemoAutomation.git
+
+Step 2: Navigate to Project Directory
+
 cd BlazeDemoAutomation
-```
 
-### Step 3: Execute Test Suite
+Step 3: Execute Test Suite
 
-```bash
 mvn clean test
-```
 
-## 8. Test Execution Report
+Step 4: Open Extent Report
 
-ExtentReports is integrated into the framework to generate an interactive HTML report.
-
-**Report location:**
-
-`reports/ExtentReport.html`
-
-Open the report using:
-
-```bash
 xdg-open reports/ExtentReport.html
-```
+
+8. Test Execution Report
+
+ExtentReports is integrated into the framework to generate an interactive HTML execution report.
+
+Report Location:
+
+reports/ExtentReport.html
 
 The report provides:
 
-- Individual test case details.
-- PASS, FAIL and SKIP status.
-- Test execution information.
-- Failure details.
-- Screenshots attached to failed tests.
+Individual test case execution details.
 
-## 9. Screenshot Management
+PASS, FAIL and SKIP status.
 
-Screenshots are stored in the `screenshots/` directory.
+Test execution information.
+
+Failure details.
+
+Screenshots attached to failed tests.
+
+9. Execution Evidence
+
+Screenshots and execution evidence are maintained in the screenshots/ directory.
 
 The framework automatically captures screenshots when a test case fails through the TestNG listener.
 
-## 10. Execution Results
+Successful Test Execution
+
+The following screenshot demonstrates the successful execution of the automated test suite.
+
+
+
+10. Test Execution Results
 
 Latest successful execution:
 
-| Metric | Result |
-|---|---:|
-| Total Test Cases | 4 |
-| Passed | 4 |
-| Failed | 0 |
-| Errors | 0 |
-| Skipped | 0 |
-| Build Status | SUCCESS |
+Metric
 
-## 11. Conclusion
+Result
 
-The BlazeDemo Automation Framework demonstrates practical implementation of Selenium WebDriver automation using Java, TestNG, Maven and Page Object Model.
+Total Test Cases
 
-It covers flight search, flight detail validation, cheapest flight selection and end-to-end flight booking with automated test reporting.
+4
 
-The framework is designed to be reusable, maintainable and extendable for additional test scenarios.
+Passed
 
+4
+
+Failed
+
+0
+
+Errors
+
+0
+
+Skipped
+
+0
+
+Build Status
+
+SUCCESS
+
+Execution Summary: All 4 automated test cases passed successfully.
+
+11. Version Control
+
+The project is maintained using Git and GitHub.
+
+GitHub Repository:
+
+https://github.com/Anjali30012002/BlazeDemoAutomation
+
+Git is used for source code version control, while GitHub hosts the project and its documentation.
+
+12. Conclusion
+
+The BlazeDemo Automation Framework demonstrates a structured approach to web automation testing using Java, Selenium WebDriver, TestNG, Maven and the Page Object Model.
+
+It covers flight search, flight detail validation, cheapest flight selection and end-to-end flight booking, supported by automated test execution reporting and screenshot evidence.
+
+The framework is designed to be reusable, maintainable and extendable for additional automation scenarios.
+
+Project Status: Successfully implemented and executed.
